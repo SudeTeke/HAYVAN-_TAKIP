@@ -1,0 +1,121 @@
+!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Çiftlik Büyükbaş Hayvan Bilgileri</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            margin: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        .form-container {
+            width: 400px;
+            margin: 0 auto 30px auto;
+            background: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            margin-top: 15px;
+            background-color: #740000;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #219150;
+        }
+
+        table {
+            width: 80%;
+            margin: 0 auto;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #2c3e50;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Çiftlik Büyükbaş Hayvan Bilgileri</h1>
+
+    <div class="form-container">
+        <form>
+            <label for="tur">Tür:</label>
+            <input type="text" id="tur" name="tur" placeholder="Örn: İnek">
+
+            <label for="kilo">Kilo:</label>
+            <input type="number" id="kilo" name="kilo" placeholder="Örn: 450">
+
+            <label for="yas">Yaş:</label>
+            <input type="number" id="yas" name="yas" placeholder="Örn: 3">
+
+            <label for="cinsiyet">Cinsiyet:</label>
+            <select id="cinsiyet" name="cinsiyet">
+                <option value="">Seçiniz</option>
+                <option value="Dişi">Dişi</option>
+                <option value="Erkek">Erkek</option>
+            </select>
+
+            <button type="submit">Kaydet</button>
+        </form>
+    </div>
+
+    <table>
+        <tr>
+            <th>Tür</th>
+            <th>Kilo (kg)</th>
+            <th>Yaş</th>
+            <th>Cinsiyet</th>
+        </tr>
+        <tr>
+            <td>İnek</td>
+            <td>450</td>
+            <td>3</td>
+            <td>Dişi</td>
+        </tr>
+        <tr>
+            <td>Boğa</td>
+            <td>700</td>
+            <td>5</td>
+            <td>Erkek</td>
+        </tr>
+    </table>
+
+</body>
+</html>
